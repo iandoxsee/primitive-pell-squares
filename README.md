@@ -1,6 +1,6 @@
 # Squares among the primitive factors of the Pell sequence
 
-**Ian Doxsee** · [Download the project page (HTML)](https://github.com/iandoxsee/primitive-pell-squares/raw/refs/heads/main/index.html) · [Read the paper (PDF)](primitive-pell-squares.pdf) · [LaTeX source](paper/main.tex) · [Verification programs](paper/anc) · [Audit](research/pell-audit.md)
+**Ian Doxsee** · [Project website](https://iandoxsee.github.io/primitive-pell-squares/) · [Offline HTML](https://github.com/iandoxsee/primitive-pell-squares/raw/refs/heads/main/index.html) · [Read the paper (PDF)](primitive-pell-squares.pdf) · [LaTeX source](paper/main.tex) · [Verification programs](paper/anc) · [Audit](research/pell-audit.md)
 
 A proposed computer-assisted proof of Robinson’s square problem for primitive Pell factors, with the manuscript, verification code, and audit notes.
 
@@ -34,7 +34,7 @@ The programs check finite parts of the argument. Assessing why the reductions co
 
 ## Read and review
 
-- Open [index.html](index.html) in a browser after downloading it. The illustrated introduction, equations, tiling diagrams and downloadable paper work offline. The [website folder](website/) contains the editable source and build instructions.
+- [Read the illustrated introduction online](https://iandoxsee.github.io/primitive-pell-squares/) or open [index.html](index.html) after downloading it. The illustrated introduction, equations, tiling diagrams and downloadable paper work offline. The [website folder](website/) contains the editable source and build instructions.
 
 - [Source package](arxiv-source.zip) contains the paper and both checks. The [metadata](arxiv-metadata.txt) are separate. No arXiv posting is implied.
 - [Internal audit](research/pell-audit.md) records attempted counterexamples and additional tests. [Literature comparison](research/pell-literature.md) distinguishes the papers consulted in full from indexed summaries.
