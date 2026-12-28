@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 254" width="880" height="254" role="img" aria-labelledby="title desc">
+<title id="title">Two square primitive Pell factors</title>
+<desc id="desc">The primitive factors at indices 7 and 30 form square arrays of 13 by 13 and 31 by 31 small cells.</desc>
+<rect width="880" height="254" rx="14" fill="#f3f6f6"/>
+<rect x="83.0" y="88.0" width="78" height="78" fill="#0E7166"/>
+<path d="M83.0 94.0h78 M89.0 88.0v78" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M83.0 100.0h78 M95.0 88.0v78" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M83.0 106.0h78 M101.0 88.0v78" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M83.0 112.0h78 M107.0 88.0v78" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M83.0 118.0h78 M113.0 88.0v78" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M83.0 124.0h78 M119.0 88.0v78" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M83.0 130.0h78 M125.0 88.0v78" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M83.0 136.0h78 M131.0 88.0v78" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M83.0 142.0h78 M137.0 88.0v78" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M83.0 148.0h78 M143.0 88.0v78" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M83.0 154.0h78 M149.0 88.0v78" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M83.0 160.0h78 M155.0 88.0v78" stroke="#f3f6f6" stroke-width="0.95"/>
+<text font-family="DejaVu Sans, sans-serif" x="236" y="94" font-size="16" font-weight="700" fill="#0E7166">INDEX  7</text>
+<text font-family="DejaVu Sans, sans-serif" x="235" y="139" font-size="28" font-weight="700" fill="#153446">169 = 13²</text>
+<text font-family="DejaVu Sans, sans-serif" x="236" y="174" font-size="16" font-weight="400" fill="#153446">13 × 13 cells</text>
+<rect x="461.0" y="34.0" width="186" height="186" fill="#2A5384"/>
+<path d="M461.0 40.0h186 M467.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 46.0h186 M473.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 52.0h186 M479.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 58.0h186 M485.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 64.0h186 M491.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 70.0h186 M497.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 76.0h186 M503.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 82.0h186 M509.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 88.0h186 M515.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 94.0h186 M521.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 100.0h186 M527.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 106.0h186 M533.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 112.0h186 M539.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 118.0h186 M545.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 124.0h186 M551.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 130.0h186 M557.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 136.0h186 M563.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 142.0h186 M569.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 148.0h186 M575.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 154.0h186 M581.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 160.0h186 M587.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 166.0h186 M593.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 172.0h186 M599.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 178.0h186 M605.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 184.0h186 M611.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 190.0h186 M617.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 196.0h186 M623.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 202.0h186 M629.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 208.0h186 M635.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<path d="M461.0 214.0h186 M641.0 34.0v186" stroke="#f3f6f6" stroke-width="0.95"/>
+<text font-family="DejaVu Sans, sans-serif" x="668" y="94" font-size="16" font-weight="700" fill="#2A5384">INDEX  30</text>
+<text font-family="DejaVu Sans, sans-serif" x="667" y="139" font-size="28" font-weight="700" fill="#153446">961 = 31²</text>
+<text font-family="DejaVu Sans, sans-serif" x="668" y="174" font-size="16" font-weight="400" fill="#153446">31 × 31 cells</text>
+<path d="M430 35v184" stroke="#bacecf" stroke-width="1.5"/>
+</svg>

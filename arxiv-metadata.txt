@@ -1,0 +1,17 @@
+Title
+Squares among the primitive factors of the Pell sequence
+
+Authors
+Ian Doxsee
+
+Primary category
+math.NT
+
+MSC-class
+11B39 (Primary) 11F20, 11Y50 (Secondary)
+
+Comments
+23 pages, 0 figures. Two Python verification programs included as ancillary files. Extensive use of Astra 6.3 is described on page 22.
+
+Abstract
+Let $P_n$ be the Pell sequence and define its primitive factors $L_n$ by $P_n=\prod_{d\mid n}L_d$ for $n\ge 1$. We propose a computer-assisted proof that the only indices $n>1$ for which $L_n$ is a square are $7$ and $30$. A scaling identity for quadratic residue symbols removes repeated odd prime factors from a necessary condition for squareness. We express the resulting signs in terms of Dedekind sums. For indices with at least two distinct odd prime factors, the sign equations either give a local contradiction, reduce the problem to indices of the form $2\cdot 3^a5^b$, or force a family of differences under doubling to vanish modulo four. The vanishing would make a fractional power of an eta quotient invariant under a congruence subgroup, contradicting bounded denominators. Two finite computations verify a floor sum identity and a system of covering congruences for quotients of associated Pell numbers.
