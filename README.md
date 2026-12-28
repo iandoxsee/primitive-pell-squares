@@ -1,6 +1,6 @@
 # Squares among the primitive factors of the Pell sequence
 
-**Ian Doxsee** · [Read the paper (PDF)](primitive-pell-squares.pdf) · [LaTeX source](paper/main.tex) · [Verification programs](paper/anc) · [Audit](research/pell-audit.md)
+**Ian Doxsee** · [Project website](https://primitive-pell-squares.ian-doxsee.chatgpt.site) · [Read the paper (PDF)](primitive-pell-squares.pdf) · [LaTeX source](paper/main.tex) · [Verification programs](paper/anc) · [Audit](research/pell-audit.md)
 
 A proposed computer-assisted proof of Robinson’s square problem for primitive Pell factors, with the manuscript, verification code, and audit notes.
 
@@ -33,6 +33,8 @@ python3 paper/anc/check-sparse.py --short
 The programs check finite parts of the argument. Assessing why the reductions cover all indices requires reading the proof.
 
 ## Read and review
+
+- [Illustrated introduction](https://primitive-pell-squares.ian-doxsee.chatgpt.site) explains the question and the tiling connection. The [website source](website/) includes the static diagrams and their generator.
 
 - [Source package](arxiv-source.zip) contains the paper and both checks. The [metadata](arxiv-metadata.txt) are separate. No arXiv posting is implied.
 - [Internal audit](research/pell-audit.md) records attempted counterexamples and additional tests. [Literature comparison](research/pell-literature.md) distinguishes the papers consulted in full from indexed summaries.

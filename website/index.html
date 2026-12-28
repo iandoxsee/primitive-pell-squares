@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Primitive Pell Squares · Ian Doxsee</title>
+<meta name="description" content="Why 169 and 961 arise in Robinson’s question about primitive Pell factors. Explore the proposed proof and its connection to domino tilings.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap bar">
+<a class="brand" href="./"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path fill="#2754c7" d="M0 0H14V14H0zM18 0H32V14H18zM18 18H32V32H18z"/><path fill="#c74c28" d="M4 22H14V32H4z"/></svg>Primitive Pell Squares</a>
+<nav aria-label="Main"><a href="#tilings">Domino tilings</a><a href="#proof">Proof outline</a><a href="https://github.com/iandoxsee/primitive-pell-squares">GitHub</a></nav>
+</header>
+<main>
+<div class="wrap hero">
+<div class="lead">
+<p class="kicker">Number theory &nbsp; / &nbsp; Ian Doxsee</p>
+<h1>Which Pell factors are <em>perfect squares?</em></h1>
+<p>Remove the factors inherited from smaller indices. At index <strong class="rust">7</strong>, what remains is 169. At index <strong class="blue">30</strong>, it’s 961. Raphael Robinson asked whether this ever happens again.</p>
+<div class="actions"><a class="button" href="../primitive-pell-squares.pdf">Read the paper</a><span>Proposed proof · 23 pages</span></div>
+</div>
+<figure><img src="squares.svg" width="516" height="416" alt="A 13 by 13 array of 169 orange cells at index 7 and a 31 by 31 array of 961 blue cells at index 30, drawn at the same scale."></figure>
+</div>
+<section class="band">
+<div class="wrap split">
+<div>
+<p class="kicker">The arithmetic</p>
+<h2>What stays behind?</h2>
+<p>Start with 0 and 1. Double the latest number and add the previous one. That gives the Pell sequence.</p>
+<img class="math" style="--w:13.8rem" src="recurrence.svg" alt="P sub n plus 2 equals twice P sub n plus 1, plus P sub n.">
+<table><caption>Pell numbers through index seven</caption>
+<tr><th scope="row"><i>n</i></th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td class="focus">6</td><td>7</td></tr>
+<tr><th scope="row"><i>P<sub>n</sub></i></th><td>0</td><td>1</td><td>2</td><td>5</td><td>12</td><td>29</td><td class="focus">70</td><td>169</td></tr>
+</table>
+</div>
+<div class="example">
+<h3>Take the sixth term, 70.</h3>
+<p>Its index has three smaller positive divisors, 1, 2 and 3. Their primitive factors are 1, 2 and 5. Divide them out to find the new contribution.</p>
+<img class="math" style="--w:19rem" src="six.svg" alt="L six equals P six divided by L one times L two times L three, or 70 divided by 10, which equals 7.">
+<p>So the primitive factor at index 6 is 7, which lies between the squares 4 and 9. At index 7 the only smaller divisor is 1, leaving the full 169.</p>
+</div>
+</div>
+</section>
+<section class="wrap split topic">
+<div>
+<p class="kicker">Robinson’s question</p>
+<h2>Two examples.<br>Any others?</h2>
+<p>Every positive index has a primitive factor <i>L<sub>n</sub></i>. Multiplying the primitive factors at all divisors of <i>n</i> recovers the Pell number.</p>
+<img class="math" style="--w:8.5rem" src="divisors.svg" alt="P n is the product of L d over all positive divisors d of n.">
+</div>
+<div>
+<p>At index 30, removing the contributions of seven proper divisors leaves another square. After cancellation the computation is short.</p>
+<img class="math" style="--w:18.4rem" src="thirty.svg" alt="L thirty equals 275807 divided by 7 times 41, which equals 961 or 31 squared.">
+<p>The manuscript proposes the following classification for all indices greater than one. The proof is open for independent review.</p>
+<img class="math" style="--w:22.5rem" src="claim.svg" alt="L n is a square if and only if n is 7 or 30.">
+</div>
+</section>
+<section id="tilings" class="band">
+<div class="wrap">
+<p class="kicker">The tiling connection</p>
+<h2>What do dominoes have to do with it?</h2>
+<figure class="boards">
+<img src="tilings0.svg" width="330" height="150" alt="Four tilings of a two-by-five board, each starting with a vertical domino.">
+<img src="tilings1.svg" width="330" height="150" alt="The four remaining tilings, one starting with a vertical domino and three with a horizontal pair.">
+<figcaption>All eight ways to cover a 2 × 5 board. Each dot marks the center of one domino.</figcaption>
+</figure>
+<div class="split">
+<div><h3>Counting by recurrence</h3>
+<p>Look at the left edge. Either one upright domino fills it, or two horizontal dominoes do. What remains is a shorter board. That’s why the counts for two rows follow the Fibonacci rule, adding the two previous counts.</p>
+<p>Wider boards also have recurrences. A central question is how many previous counts are needed. The answer depends on whether different terms in a formula for the count coincide.</p></div>
+<div><h3>Where Pell factors enter</h3>
+<p>For wider boards, <a href="https://arxiv.org/abs/2605.28195v1">Guo and Tao</a> identify a positive product <i>R<sub>n</sub></i> built from the quantities that appear in the counting formula. Its square is exactly a primitive Pell factor.</p>
+<img class="math" style="--w:14rem" src="mode.svg" alt="R n squared equals L n for n greater than two.">
+<p>So asking whether that product is an integer leads directly to Robinson’s problem. This tests one kind of relation. The full recurrence question involves others.</p></div>
+</div>
+</div>
+</section>
+<section class="wrap proof" id="proof">
+<div><p class="kicker">Inside the paper</p><h2>How to rule out infinitely many indices</h2>
+<p>A longer search could find a third example. Proving there is no third example takes an argument that reaches every index.</p></div>
+<dl>
+<dt>Reduce the exponents</dt><dd>A square must pass certain tests with answers +1 or −1. A scaling identity turns repeated odd prime powers into a test involving only the distinct odd primes. <small>Sections 2–3</small></dd>
+<dt>Compare positions under doubling</dt><dd>Dedekind sums encode the signs. Comparing a position with its double produces equations that often contradict one another locally. <small>Sections 4, 6–8</small></dd>
+<dt>Use the denominators</dt><dd>In the remaining general case, those equations would force a modular function to have bounded denominators. Its explicit series has ever larger powers of two in the denominators. The two conclusions are incompatible. <small>Section 5</small></dd>
+<dt>Check the finite steps</dt><dd>One program makes 7,328 comparisons for the sign formula. A second verifies 1,326 lifting steps in the separate argument for indices with at most one distinct odd prime. These computations cover specific lemmas. <small>Section 3 and Appendix A</small></dd>
+</dl>
+</section>
+</main>
+<footer>
+<div class="wrap split"><div><h2>Read and verify</h2>
+<p>Ian Doxsee used <strong>Astra 6.3</strong> extensively to develop the arguments, search for counterexamples, write the programs and prepare the paper. The internal checks leave the full proof open to external scrutiny.</p></div>
+<nav aria-label="Research materials">
+<a href="../primitive-pell-squares.pdf">Manuscript (PDF)</a>
+<a href="https://github.com/iandoxsee/primitive-pell-squares/tree/main/paper">LaTeX and verification programs</a>
+<a href="https://github.com/iandoxsee/primitive-pell-squares/blob/main/research/pell-audit.md">Internal audit</a>
+<a href="https://github.com/iandoxsee/primitive-pell-squares/blob/main/research/pell-literature.md">Literature and earlier results</a>
+</nav></div>
+</footer>
+</body>
+</html>
